@@ -7,4 +7,6 @@ public interface CategoryRepository extends JpaRepository<Category, Long> {
 
     public Boolean existsByNameIgnoreCase(String name);
 
+    public Category findByName(String name);
+
 }
